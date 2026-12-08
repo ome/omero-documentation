@@ -201,33 +201,29 @@ OMERO support policies
       - Release date
       - Supported until
       - OMERO 5.6
-    * - 12
-      - Sep 2019
-      - Nov 2024
-      - |Dropped|
-    * - 13
-      - Sep 2020
-      - Nov 2025
-      - |Dropped|
     * - 14
       - Sep 2021
       - Nov 2026
-      - |Supported|
+      - |Dropped|
     * - 15
       - Sep 2022
       - Nov 2027
-      - |Recommended|
+      - |Supported|
     * - 16
       - Sep 2023
       - Nov 2028
-      - |Recommended|
+      - |Supported|
     * - 17
       - Sep 2024
       - Nov 2029
-      - |Upcoming|
+      - |Recommended|
     * - 18
       - Sep 2025
       - Nov 2030
+      - |Recommended|
+    * - 19
+      - Nov 2026
+      - Nov 2031
       - |Upcoming|
 
 
